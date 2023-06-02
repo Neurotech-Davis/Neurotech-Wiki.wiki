@@ -13,10 +13,10 @@
 
 [Lecture 6 - EEG Signal Processing](https://docs.google.com/presentation/d/1o-b0HhEYY-mqn2PE_5JR_K5lkPkamlUm4qOVKdIp6Eo/edit?usp=sharing ) | [Recording](https://ucdavis.zoom.us/rec/share/JhavErl66vcX8kVLDO1poT4VvRqHp_sGeCfUyxVWhjhOEKJGZkJxe609rBYS2Nti.qnZQuaRbZAHNtnfD?startTime=1669086765000 )
 
-***
 
 ### Workshops
 
 [Workshop 1 - OpenBCI & MUSE Demo](https://docs.google.com/presentation/d/1uUAWXytwtZD-wETvqmoGK5HyE9YvNRTtZOIgcEpL5FE/edit?usp=sharing )
 
 [Workshop 2 - EEG Signal Analysis Workshop](https://docs.google.com/presentation/d/1tPBUEhSmhPsKBOd1V2ZbS6B4YZjNmqECSIWz2O0shGI/edit?usp=sharing)
+
