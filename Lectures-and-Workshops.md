@@ -1,3 +1,4 @@
+### Basics
 [Lecture 1 - Intro to Neurotechnology & BCIs](https://docs.google.com/presentation/d/1ApocJmdvIaMrYFblFS6BZ_lc6M6NvVbY-UY3VxQQ8AY/edit?usp=sharing ) | [Recording](https://ucdavis.zoom.us/rec/share/5E39c6O6LCXYTJ5kgafDfcMxYp3pP4AK3wv55NX3UUgsryuon_djHl-LgazzlKsP.n9pfsh-7kw8Ix0-9?startTime=1666920093000)
 
 [Lecture 2 - Intro to Neuroscience & EEGs](https://docs.google.com/presentation/d/1RDX82K90qK6Rg-O6Yh71HLykNv6SPA0Fu6IlfwZVfXY/edit#slide=id.g157b97297c0_0_0 ) | [Recording](https://ucdavis.zoom.us/rec/share/GzmmOJ0mx_WQOFb66gq4Y8O2wSboP4OZIYVmD1GDKnpwWA5ryYXyv9fB6scP4Bb9.gvCbDWQeZcFOScV2?startTime=1667269299000 )
