@@ -137,4 +137,22 @@ def greet(name):
 greet("Alice")\
 ```
 
+<a name="modules-and-packages"></a>
+## 5.Modules and Packages
+Python has a rich ecosystem of modules and packages to extend its functionality. We installed some earlier if you followed the getting started section.
+
+```
+# Importing a module
+import math
+import numpy as np
+
+# Using a module function
+print(math.sqrt(16))
+
+# using numpy
+arr = np.array([[1, 2],
+                [3, 4]])
+print("Matrix: \n", arr)
+```
+
 
