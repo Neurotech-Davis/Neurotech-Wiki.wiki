@@ -1,8 +1,6 @@
-### Welcome to the Neurotech-Wiki!
-
 Welcome to the Neurotech Wiki, your comprehensive resource for all things related to neurotechnology. Here you will find learning resources, documentation and guides. 
 
-#### What is Neurotech?
+### What is Neurotech?
 
 Neurotechnology, or Neurotech for short, is a dynamic and multidisciplinary field that harnesses the power of technology to study and interact with the brain and the nervous system. It encompasses a wide range of exciting areas, including:
 
@@ -13,7 +11,7 @@ Signal Processing: Dive into the world of signal processing, where we analyze an
 * Deep Learning: Explore the role of deep learning in decoding brain signals and advancing neuroscientific research.
 Neuroethical Considerations: Delve into the ethical dimensions of neurotech, including issues related to privacy, consent, and responsible data use.
 
-#### How to use this Wiki?
+### How to use this Wiki?
 
 This wiki is designed to be a collaborative space where we can collect our resources and insights and share them with you. Here's how you can make the most of it:
 
