@@ -19,3 +19,8 @@ This wiki is designed to be a collaborative space where we can collect our resou
 * Contribute: Feel free to reach out to any Neurotech officer to contribute to this wiki, we are more than happy to let you contribute. There is always something to add in the Wiki as it is always a work in progress
 * Learn: Whether you're a beginner or an expert, you'll find articles that cater to your level of knowledge. 
 
+To clone this Wiki locally, enter the following command
+```
+$ git clone https://github.com/YOUR_USERNAME/Neurotech-Wiki.wiki.git
+```
+
