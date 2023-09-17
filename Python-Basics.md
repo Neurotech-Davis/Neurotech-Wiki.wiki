@@ -155,4 +155,58 @@ arr = np.array([[1, 2],
 print("Matrix: \n", arr)
 ```
 
+<a name="file-handling"></a>
+## 6. File Handling
+Python provides functions for reading from and writing to files.
+
+```
+# Opening a file for reading
+with open("file.txt", "r") as file:
+    content = file.read()
+
+# Opening a file for writing
+with open("new_file.txt", "w") as file:
+    file.write("Hello, World!")
+```
+
+<a name="error-handling"></a>
+## 7. Error Handling
+Use `try` and `except` blocks to handle errors gracefully.
+
+```
+try:
+    # Code that might raise an exception
+except ExceptionType:
+    # Code to handle the exception
+else:
+    # Code to execute if no exception is raised
+finally:
+    # Code that always runs, regardless of exceptions
+```
+
+<a name="object-oriented-programming"></a>
+## 8. Object Oriented Programming
+Python supports object-oriented programming (OOP) principles like classes and inheritance.
+
+```
+class Animal:
+    def __init__(self, name):
+        self.name = name
+
+    def speak(self):
+        pass
+
+class Dog(Animal):
+    def speak(self):
+        return f"{self.name} says Woof!"
+
+# Creating objects
+dog = Dog("Buddy")
+print(dog.speak())
+```
+
+<a name="conclusion"></a>
+## 9. Conclusion 
+This Python tutorial covered the fundamental concepts of the Python programming language, including variables, data types, control structures, functions, modules, file handling, error handling, and object-oriented programming. Python is a versatile language with a vast ecosystem of libraries and frameworks, making it suitable for your Neurotech projects. 
+
 
