@@ -1,0 +1,1 @@
+This page serves as a mere introduction to the syntax of python and its capabilities. For more further examples on specific libraries/packages please refer to the appropriate documentation. 
