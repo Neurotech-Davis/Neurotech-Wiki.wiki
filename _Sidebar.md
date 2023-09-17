@@ -1,1 +1,1 @@
-## Welcome to the Neurotech-Wiki
+## Feel free to reach out to contribute to this Wiki
