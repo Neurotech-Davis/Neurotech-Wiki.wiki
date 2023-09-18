@@ -21,6 +21,6 @@ This wiki is designed to be a collaborative space where we can collect our resou
 
 To clone this Wiki locally, enter the following command
 ```
-$ git clone https://github.com/YOUR_USERNAME/Neurotech-Wiki.wiki.git
+git clone https://github.com/Neurotech-Davis/Neurotech-Wiki.wiki.git
 ```
 
