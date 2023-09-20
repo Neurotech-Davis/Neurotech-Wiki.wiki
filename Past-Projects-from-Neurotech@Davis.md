@@ -3,7 +3,7 @@ _By Prakhar Sinha for Neurotech@Davis_
 Neuotech@Davis has made a lot of neruotech projects over the past year. This article will go over the work we have done in the past as well as briefly touch on what exactly those projects did. 
 
 # Dino Game 
-### By Prakhar Sinha, Maitri Khanna, Raymond Doan, Avni Bafna, Brian Nguyen, Nhu Bui, Ankita Chatterjee
+_By Prakhar Sinha, Maitri Khanna, Raymond Doan, Avni Bafna, Brian Nguyen, Nhu Bui, Ankita Chatterjee_
 The Dino Game was one of the first fully functional BCI projects that we developed. It was quite rudimentary but it was a major stepping stone for our club to build more interesting and complex BCI’s. 
 ## What it did
 The Dino Game BCI was spawned out of the need to have a project to show off at the 2023 Davis Neurofest event. This was an event dedicated to showcasing UC Davis’s advancements in neurotechnology and Neuroscience. We needed to completely develop this project in less than 3 months. 
@@ -16,7 +16,7 @@ The Dino Game functioned as follows. On the “front-end”, the user was able t
 
 # Expanding the P300 Oddball Paradigm for a Versatile BCI System with Macro Command Input
 
-### By Prakhar Sinha, Maitri Khanna, Jordan Ogbu Felix, Devia Dham, Aurielle Jocom, Mathangi Venkatakrishnan, Raymond Kang
+_By Prakhar Sinha, Maitri Khanna, Jordan Ogbu Felix, Devia Dham, Aurielle Jocom, Mathangi Venkatakrishnan, Raymond Kang_
 The P300 Macro Speller was a really novel idea that was in development for the 2023 Neurotech California Conference. It utilized the P300 paradigm in order to simulate Vim commands.
 
 ## What it did
@@ -31,7 +31,7 @@ This project utilized the OpenBCI Cyton and Openvibe. Openvibe is meant to be an
 
 # Maximizing Learning Potential: An EEG-based Haptic Feedback BCI Solution for Improving Student Focus 
 
-### By Prakhar Sinha, Maitri Khanna, Jordan Ogbu Felix, Ayraman Bhatia, Grace Lim, Nhu Bui, Ramneek Chahil, Vraj Thakkar
+_By Prakhar Sinha, Maitri Khanna, Jordan Ogbu Felix, Ayraman Bhatia, Grace Lim, Nhu Bui, Ramneek Chahil, Vraj Thakkar_
 
 The haptic feedback BCI is arguably Neurotech@Davis’s most successful and robust BCI to date. This BCI is especially notable for winning 3rd place in the 2023 NeurotechX competition and winning against the likes of UCLA, UC Berkeley, and Rice University.
 
@@ -46,7 +46,7 @@ OpenBCI EEG hardware was used to collect samples of the brain waves which were u
 
 # Controllerless Basketball Game using EEG-Based BCI: A Novel Approach for Virtual Reality Gaming 
 
-### By Prakhar Sinha, Maitri Khanna, Jordan Ogbu Felix, Adit Jain, Priyal Patel, Rytham D, Sasinathaya Aphichatphokhin, Tarun Devesetti
+_By Prakhar Sinha, Maitri Khanna, Jordan Ogbu Felix, Adit Jain, Priyal Patel, Rytham D, Sasinathaya Aphichatphokhin, Tarun Devesetti_
 
 The haptic feedback was a big step for Neurotech@Davis as it was the first fully functional BCI using the OpenBCI Cyton board that we developed. This BCI is especially notable for winning 3rd place (out of 3 entrees) in the 2023 Neurotech California Conference.
 
@@ -62,7 +62,7 @@ Brainflow was used to parse the EEG signals and detect the desired stimuli in re
 
 # Approach to Stress Detection and Alleviation using EEG-Based BCI with Targeted Music Therapy
 
-### By Prakhar Sinha, Maitri Khanna, Jordan Ogbu Felix, Anisha Patel, Avni Bafna, Brian Nguyen, Dat Mai, Heidi Sailor, Nabeha Barkatullah
+_By Prakhar Sinha, Maitri Khanna, Jordan Ogbu Felix, Anisha Patel, Avni Bafna, Brian Nguyen, Dat Mai, Heidi Sailor, Nabeha Barkatullah_
 
 The development of this BCI was slow and steady but it ultimately yielded an innovative and robust result. It was developed for the 2023 Neurotech California Conference. 
 
