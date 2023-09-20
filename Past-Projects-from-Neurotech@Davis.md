@@ -4,6 +4,7 @@ Neuotech@Davis has made a lot of neruotech projects over the past year. This art
 
 # Dino Game 
 _By Prakhar Sinha, Maitri Khanna, Raymond Doan, Avni Bafna, Brian Nguyen, Nhu Bui, Ankita Chatterjee_
+
 The Dino Game was one of the first fully functional BCI projects that we developed. It was quite rudimentary but it was a major stepping stone for our club to build more interesting and complex BCI’s. 
 ## What it did
 The Dino Game BCI was spawned out of the need to have a project to show off at the 2023 Davis Neurofest event. This was an event dedicated to showcasing UC Davis’s advancements in neurotechnology and Neuroscience. We needed to completely develop this project in less than 3 months. 
@@ -17,6 +18,7 @@ The Dino Game functioned as follows. On the “front-end”, the user was able t
 # Expanding the P300 Oddball Paradigm for a Versatile BCI System with Macro Command Input
 
 _By Prakhar Sinha, Maitri Khanna, Jordan Ogbu Felix, Devia Dham, Aurielle Jocom, Mathangi Venkatakrishnan, Raymond Kang_
+
 The P300 Macro Speller was a really novel idea that was in development for the 2023 Neurotech California Conference. It utilized the P300 paradigm in order to simulate Vim commands.
 
 ## What it did
