@@ -1,5 +1,14 @@
 _By Avni Bafna for Neurotech@Davis_
 
+## Table of Contents
+
+1. [Signal Processing Pipeline](#getting-started)
+2. [Data Pre-processing](#variables-and-data-types)
+3. [Steps for Pre-processing](#control-structures)
+4. [Epoching](#functions)
+5. [Feature Etraction](#modules-and-packages)
+6. [Classisfier](#file-handling)
+
 # 1. Signal Processing Pipeline
 
 ## 1.1 What to do after collecting data?
