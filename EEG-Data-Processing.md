@@ -1,6 +1,6 @@
-### By Avni Bafna for Neurotech@Davis
+_By Avni Bafna for Neurotech@Davis_
 
-Signal Processing Pipeline
+### Signal Processing Pipeline
 
 What to do after collecting data?
 After collecting EEG (electroencephalography) data in a neurotech project, there are several important steps you can take to process, analyze, and interpret the data effectively. These steps are:
