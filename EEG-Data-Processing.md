@@ -155,11 +155,12 @@ raw.plot(scalings='auto')
 ## 3.4 Removing bad channels
 EEG data might contain ‘bad’ channels that do not provide accurate information and it is important to remove them from the analysis.
 A channel might be excluded if:
-* The electrode was placed improperly or had poor contact with the scalp.
-* The channel malfunctioned.
-* By visualizing the raw data, we can identify ‘bad’ channels that have no signal or look noisier than other channels.
-* After identifying the bad channels, we can exclude them from the analysis by creating a subset of channels marked as ‘bad’.
-* An optional step would be to interpolate (fill in the missing data) by using the activity of surrounding channels to make an educated guess of activity at the bad channel.
+- The electrode was placed improperly or had poor contact with the scalp.
+- The channel malfunctioned.
+
+By visualizing the raw data, we can identify ‘bad’ channels that have no signal or look noisier than other channels.
+After identifying the bad channels, we can exclude them from the analysis by creating a subset of channels marked as ‘bad’.
+An optional step would be to interpolate (fill in the missing data) by using the activity of surrounding channels to make an educated guess of activity at the bad channel.
 
 ```
 # Mark channels as bad
@@ -181,3 +182,115 @@ Downsampling can also result in loss of high-frequency information and introduce
 ## 3.6 Re-referencing (optional)
 Re-reference the data to a common point of reference if it was initially referenced to individual electrodes.
 References should be located as far away from the signal of interest (ie. Mastoid, earlobe)
+
+# 4. Epoching
+
+## 4.1 What is epoching?
+Epoching involves dividing continuous EEG data into smaller segments known as "epochs." Each epoch corresponds to a specific time interval of interest within the EEG recording. Epoching is a fundamental step that enables researchers to analyze brain activity in response to events, stimuli, or conditions.
+## 4.2 Approaches to Epoching
+- Time-Based Epoching:
+In time-based epoching, EEG data is divided into fixed time intervals, regardless of specific events or stimuli.
+Epochs are created by splitting the continuous EEG signal into equal-duration segments, often referred to as "time windows."
+This approach is useful when you're interested in studying general patterns of brain activity over time, without focusing on specific events or stimuli.
+Time-based epoching can help capture long-term trends, such as changes in brain activity during different phases of a task or recording session.
+- Stimulation-Based Epoching:
+In simulation-based epoching, EEG data is segmented based on specific events or stimuli of interest.
+Epochs are defined around event markers that represent the occurrence of stimuli, tasks, or conditions.
+Each epoch captures the brain's response to a particular event, allowing researchers to analyze the neural processes associated with those events.
+Stimulation-based epoching is commonly used in event-related potential (ERP) studies, where researchers are interested in characterizing the brain's response to specific sensory, cognitive, or motor events.
+
+
+# 5. Feature Extraction
+
+## 5.1 What is feature extraction?
+Feature extraction is a process in which meaningful and informative attributes or features are derived from raw data. In the context of EEG (electroencephalography) data analysis, feature extraction involves transforming the complex EEG signal into a set of representative features that capture essential characteristics of brain activity. These extracted features serve as inputs for further analysis, classification, and interpretation.
+## 5.2 Why is feature extraction important?
+- Dimensionality Reduction:
+EEG data can consist of hundreds or thousands of data points (channels) collected over time. Extracting relevant features condenses this high-dimensional data into a smaller set of informative attributes, reducing computational complexity and memory requirements.
+-  Information Compression:
+ Feature extraction condenses raw EEG signals into meaningful representations that capture essential characteristics of brain activity. This compression retains important information while discarding noise and irrelevant details.
+- Machine Learning:
+Many machine learning algorithms work better with lower-dimensional feature sets. Well-chosen features can improve the performance of algorithms by providing them with more relevant information.
+- Statistical Significance:
+Extracted features can be used as input to statistical tests, making it easier to analyze and compare data between different conditions or groups.
+Depending on the research question, you can tailor feature extraction to focus on specific aspects of the EEG data, such as frequency content, temporal patterns, or connectivity.
+## 5.3 Methods of feature extraction
+- Manual Feature Extraction:
+Manual feature extraction involves selecting and computing features from data based on domain knowledge and expertise. Researchers identify relevant attributes by understanding the underlying phenomena and selecting features that are informative for the analysis. This approach requires a deep understanding of the data and its context, as well as expertise in signal processing and neuroscience. Manual feature extraction can lead to highly interpretable and domain-specific features, but it can be time-consuming and might not capture all subtle patterns in complex data.
+- Automatic Feature Extraction:
+Automatic feature extraction employs algorithms to automatically identify relevant features from raw data. These algorithms learn from the data itself and capture patterns that might not be immediately apparent to humans. Techniques such as deep learning, wavelet transforms, and principal component analysis (PCA) are used to extract features without manual intervention. Automatic methods can efficiently handle high-dimensional data, uncover intricate patterns, and be more robust to noise. However, they might produce features that are less interpretable than those obtained through manual extraction.
+## 5.4 Event Related Potential
+Event-related potentials (ERPs) are small, rapid fluctuations in the electroencephalogram (EEG) signal that occur in response to specific sensory, cognitive, or motor events. ERPs are time-locked to the onset of these events and provide valuable insights into the brain's neural processing of different stimuli or conditions. ERPs are widely used in neuroscience, cognitive psychology, and clinical research to study the timing, amplitude, and topography of brain responses to various stimuli or tasks.
+Some examples of ERPs are:
+- P300 (Oddball Paradigm):
+In an oddball paradigm, participants are presented with a series of stimuli, most of which are common (frequent), and some are rare (infrequent or deviant).
+The P300 ERP is a positive deflection in the EEG waveform that occurs around 300 milliseconds after the presentation of a rare or target stimulus.
+P300 is associated with attention, cognitive processing, and the detection of significant or unexpected events.
+- N170 (Face Recognition):
+The N170 ERP is a negative deflection occurring around 170 milliseconds after the presentation of faces or other visually complex stimuli.
+N170 is particularly pronounced when participants are presented with faces compared to other object categories.
+It reflects early visual processing and is often associated with face perception and recognition.
+- Mismatch Negativity (MMN):
+MMN is a negative ERP component that occurs when participants are presented with an unexpected or deviant stimulus in a sequence of standard stimuli.
+It appears around 100-250 milliseconds after the presentation of the deviant stimulus.
+MMN is related to the brain's automatic detection and processing of auditory changes and can be used to study sensory memory and cognitive processes.
+- N400 (Language Processing):
+The N400 ERP is a negative deflection occurring around 400 milliseconds after the presentation of a semantically incongruent word or phrase within a sentence.
+It reflects semantic processing and is sensitive to violations in the meaning or context of language.
+- Contingent Negative Variation (CNV):
+CNV is a slow, negative-going potential that emerges during the anticipation of an upcoming event or stimulus.
+It is often used in studies involving temporal expectations and preparation for motor responses.
+- Error-Related Negativity (ERN):
+ERN is a negative deflection that occurs shortly after an individual makes an error during a cognitive task.
+It is thought to reflect the brain's detection of errors and is associated with conflict monitoring and response inhibition.
+## 5.5 Feature Extraction Techniques
+- Principal component analysis, or PCA, is a dimensionality-reduction method that is often used to reduce the dimensionality of large data sets, by transforming a large set of variables into a smaller one that still contains most of the information in the large set.
+- ICA is a statistical procedure that splits a set of mixed signals to its sources without previous information on the nature of the signal. The only assumption involved in the ICA is that the unknown underlying sources are mutually independent in statistical terms. ICA assumes that the observed EEG signal is a mixture of several independent source signals coming from multiple cognitive activities or artifacts.
+- Locally linear embedding (LLE) seeks a lower-dimensional projection of the data which preserves distances within local neighborhoods. It can be thought of as a series of local Principal Component Analyses which are globally compared to find the best non-linear embedding.
+- t-SNE ( t-Distributed Stochastic Neighbor Embedding) is a technique that visualizes high dimensional data by giving each point a location in a two or three-dimensional map. The technique is the Stochastic Neighbor Embedding (SNE) variation that is much easier to optimize and produces significantly better visualization.
+## 5.6 Fourier Transform
+Fourier Transform is a mathematical technique used to analyze and transform a signal from its original time domain representation into its frequency domain representation. In the context of EEG (electroencephalography), the Fourier Transform is used to understand the frequency components present in the EEG signals, revealing information about the underlying neural activity.
+- Time Domain to Frequency Domain:
+EEG signals are originally recorded as a series of voltage measurements over time. The Fourier Transform converts these time-domain EEG signals into a representation that shows how much energy is present at different frequencies.
+- Components of Fourier Transform:
+The Fourier Transform decomposes the EEG signal into a sum of sinusoidal waves (sine and cosine functions) of different frequencies and amplitudes.
+Each component in the sum represents a specific frequency component within the original EEG signal.
+- Frequency Spectrum:
+The output of the Fourier Transform is a frequency spectrum, which is a plot of frequency on the x-axis and the corresponding magnitude or power of each frequency component on the y-axis.
+The spectrum shows which frequencies are present in the EEG signal and how strong they are.
+- Dominant Frequency Bands:
+EEG signals typically contain multiple frequency components, which can be categorized into different frequency bands: delta (0.5-4 Hz), theta (4-8 Hz), alpha (8-13 Hz), beta (13-30 Hz), and gamma (30-100 Hz).
+Analyzing the power distribution across these frequency bands can provide insights into the brain's activity during different cognitive states.
+- Power Spectral Density (PSD):
+The power spectral density is a measure of how the power of each frequency component in the EEG signal is distributed across the frequency spectrum.
+The PSD provides information about the relative strength of different frequency bands, allowing researchers to identify dominant frequencies and trends in brain activity.
+
+# 6. Classifier
+
+## 6.1 What is a Classifier?
+A classifier is a fundamental component in machine learning that's used to assign labels or categories to input data based on patterns and features present in the data. It's a model that learns from labeled examples in a training dataset and then predicts the labels of new, unseen data. The goal of a classifier is to generalize from the training data to accurately classify unknown instances.
+## 6.2 How does a classifier work?
+- Training Phase:
+During the training phase, a classifier is presented with a labeled dataset where each data point is associated with a known category or label.
+The classifier analyzes the features of the training data and learns to recognize patterns that distinguish different classes.
+- Feature Extraction:
+Features extracted from the data are important inputs for the classifier. These features might be manually selected, automatically derived, or a combination of both.
+- Model Building:
+The classifier builds a model based on the relationships between the features and the corresponding labels in the training data.
+The model captures the decision boundaries or decision rules that separate different classes in the feature space.
+- Prediction Phase:
+Once the model is trained, it's used to predict the labels of new, unseen data that was not part of the training dataset.
+The classifier applies the learned decision rules to the feature vectors of the new data to make predictions.
+- Evaluation:
+The accuracy and performance of the classifier are evaluated using various metrics, such as accuracy, precision, recall, F1 score, and confusion matrices.
+The classifier's ability to generalize to new, unseen data is a key indicator of its effectiveness.
+- Classification Output:
+The output of the classifier is the predicted label or class for each input data point.
+The classifier assigns a label that it believes is most appropriate based on the patterns it learned during training.
+## 6.3 Types of Classifiers
+- Decision Trees: Hierarchical tree-like structures that split data based on feature values.
+- Random Forests: Ensembles of decision trees that combine their predictions.
+- Support Vector Machines (SVM): Creates hyperplanes to separate data points of different classes.
+- K-Nearest Neighbors (KNN): Assigns a label to a data point based on the labels of its k-nearest neighbors.
+- Naive Bayes: Uses probabilistic models based on Bayes' theorem to predict labels.
+- Neural Networks: Complex models that consist of layers of interconnected nodes, known as neurons.
