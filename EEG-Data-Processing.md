@@ -96,7 +96,7 @@ raw.filter(l_freq=3, h_freq=None)
 raw.plot(duration=200, scalings='auto')
 ```
 
- ### 3.2.2 Low-Pass Filter:
+### 3.2.2 Low-Pass Filter:
 A low-pass filter attenuates frequencies above a certain cutoff frequency and allows lower frequencies to pass through.
 In EEG preprocessing, a low-pass filter helps remove high-frequency noise, muscle artifacts, and high-frequency components that are not relevant to the analysis.
 Common cutoff frequencies for low-pass filters in EEG data preprocessing are typically around 40 Hz.
