@@ -2,13 +2,14 @@ _By Avni Bafna for Neurotech@Davis_
 
 ## Table of Contents
 
-1. [Signal Processing Pipeline](#getting-started)
-2. [Data Pre-processing](#variables-and-data-types)
-3. [Steps for Pre-processing](#control-structures)
-4. [Epoching](#functions)
-5. [Feature Etraction](#modules-and-packages)
-6. [Classisfier](#file-handling)
+1. [Signal Processing Pipeline](#pipeline)
+2. [Data Pre-processing](#data)
+3. [Steps for Pre-processing](#preprocessing)
+4. [Epoching](#epoching)
+5. [Feature Etraction](#feature)
+6. [Classifier](#classifier)
 
+<a name="pipeline"></a>
 # 1. Signal Processing Pipeline
 
 ## 1.1 What to do after collecting data?
@@ -26,6 +27,7 @@ After collecting EEG (electroencephalography) data in a neurotech project, there
 * Frequency and Time-Frequency Analysis: Processing allows for the analysis of frequency components and changes over time. Brain activity is often associated with specific frequency bands, and time-frequency analysis helps identify when and where these frequency changes occur during different tasks or conditions.
 * Classification and Pattern Recognition: Processed EEG data can be used to train machine learning models for classification tasks. These models can differentiate between different cognitive states, emotions, or clinical conditions based on patterns present in the data.
 
+<a name="data"></a>
 # 2. Data Pre-processing
 
 ## 2.1 What is Data Preprocessing?
@@ -48,7 +50,8 @@ Preprocessing refers to the procedure of removing noise and enhancing the signal
 * MNE (Magnetoencephalography and Electroencephalography) is an open-source Python library focused on processing and analyzing EEG and MEG data, offering tools for data preprocessing, visualization, source localization, and statistical analysis.
 * Brainflow is an open-source library that provides a unified API for working with various EEG, EMG, and ECG devices, enabling developers to interact with neurophysiological data using a consistent interface.
 
-# 3. Steps for Preprocessing
+<a name="preprocessing"></a>
+# 3. Steps for Pre-processing
 
 ## 3.0 Setting-Up the Environment
 Before starting preprocessing import and install the dependencies.
@@ -192,6 +195,7 @@ Downsampling can also result in loss of high-frequency information and introduce
 Re-reference the data to a common point of reference if it was initially referenced to individual electrodes.
 References should be located as far away from the signal of interest (ie. Mastoid, earlobe)
 
+<a name="epoching"></a>
 # 4. Epoching
 
 ## 4.1 What is epoching?
@@ -208,7 +212,7 @@ Epochs are defined around event markers that represent the occurrence of stimuli
 Each epoch captures the brain's response to a particular event, allowing researchers to analyze the neural processes associated with those events.
 Stimulation-based epoching is commonly used in event-related potential (ERP) studies, where researchers are interested in characterizing the brain's response to specific sensory, cognitive, or motor events.
 
-
+<a name="feature"></a>
 # 5. Feature Extraction
 
 ## 5.1 What is feature extraction?
@@ -274,6 +278,7 @@ Analyzing the power distribution across these frequency bands can provide insigh
 The power spectral density is a measure of how the power of each frequency component in the EEG signal is distributed across the frequency spectrum.
 The PSD provides information about the relative strength of different frequency bands, allowing researchers to identify dominant frequencies and trends in brain activity.
 
+<a name="classifier"></a>
 # 6. Classifier
 
 ## 6.1 What is a Classifier?
