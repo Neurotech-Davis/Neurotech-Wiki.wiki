@@ -1,6 +1,6 @@
 _By Avni Bafna for Neurotech@Davis_
 
-# Signal Processing Pipeline
+# 1. Signal Processing Pipeline
 
 ## What to do after collecting data?
 
