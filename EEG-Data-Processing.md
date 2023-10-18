@@ -18,7 +18,7 @@ After collecting EEG (electroencephalography) data in a neurotech project, there
 
 * Preprocessing the raw data
 * Feature Extraction
-* Classificationhttps://github.com/Neurotech-Davis/Neurotech-Wiki/wiki/_new
+* Classification
 
 ## 1.2 Why is signal processing necessary?
 * Noise Reduction and Artifact Removal: EEG signals are often contaminated with various types of noise, including muscle activity, eye blinks, electrical interference, and environmental noise. Signal processing techniques help to remove or reduce these artifacts, allowing researchers to focus on the brain's electrical activity of interest.
